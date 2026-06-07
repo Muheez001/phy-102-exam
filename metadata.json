@@ -1,0 +1,6 @@
+{
+  "name": "PHY102 Physics Solver",
+  "description": "An elite, automated physics engine, verification sandbox, and syllabus topic mapper for PHY102 MCQs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
